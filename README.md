@@ -38,20 +38,19 @@ and generates stack-based VM instructions executable in a custom virtual machine
 
 ---
 
-# Project Structure
+## Project Structure
+```text
 mathExpr/
-├── lexer.py # Tokenizes input expressions
-├── parser.py # Parses tokens and builds AST
-├── ast_nodes.py # AST node classes with pretty-printing
+├── lexer.py        # Tokenizes input expressions
+├── parser.py       # Parses tokens and builds AST
+├── ast_nodes.py    # AST node classes with pretty-printing
 ├── type_checker.py # Semantic analysis (type checking)
-├── optimizer.py # Constant folding optimizer
-├── codegen.py # Stack-based VM code generator
-├── vm.py # Stack-based virtual machine
-├── main.py # Example program to run expressions
-└── README.md # Project documentation
-
-
-
+├── optimizer.py    # Constant folding optimizer
+├── codegen.py      # Stack-based VM code generator
+├── vm.py           # Stack-based virtual machine
+├── main.py         # Example program to run expressions
+└── README.md       # Project documentation
+```
 ---
 
 ## Setup & Run
@@ -59,14 +58,19 @@ mathExpr/
 ```bash
 git clone <https://github.com/thelalem/MathExpr>
 cd mathExpr
+```
 2. Run main.py
+```bash
 python main.py
+```
 3. Edit main.py to change the expressions or variable values
-
     Example:
+   ```bash
     text = "sin(a + 2) * 3"
     variables = {"a": 1}
-
+   ```
+    Output
+   ```
     AST: ((SIN((Var(a) PLUS Number(2.0))) MUL Number(3.0))
     Optimized AST: ((SIN((Var(a) PLUS Number(2.0))) MUL Number(3.0))
     Generated VM code:
@@ -77,8 +81,8 @@ python main.py
     PUSH 3.0
     MUL
     Result: 0.4233600241796016
-```
-
+   ```
+   
 # Notes
 - Fully demonstrates compiler phases from lexing → parsing → AST → type checking → optimization → code generation → execution.
 - Custom stack-based VM executes arithmetic expressions with variables and math functions.
@@ -87,4 +91,8 @@ python main.py
 # Course Information
 Course: Compiler Design
 Year: 3rd Year
+<<<<<<< HEAD
 Date: 2026-01-28
+=======
+Date: 2026-01-28
+>>>>>>> b8ab0c826b7ff7f846ce97548473b1d5c2eea801
