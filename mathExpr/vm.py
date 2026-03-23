@@ -1,4 +1,4 @@
-import math
+import math;
 
 class StackVM:
     def __init__(self):

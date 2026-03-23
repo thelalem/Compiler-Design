@@ -9,7 +9,7 @@ and generates stack-based VM instructions executable in a custom virtual machine
 ---
 ## Group Members
 
-- **Zelalem Argaw Wodajo**
+- **Zelalem Argaw**
 - **Khalid Abduljelil**
 - **Naod Wubshet**
 - **Edomiyas Wondwossen**

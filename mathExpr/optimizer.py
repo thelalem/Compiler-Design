@@ -36,11 +36,11 @@ class ConstantFolder:
             arg = self.fold(node.argument)
             
             if isinstance(arg, Number):
-                if node.func_name == 'SIN':
+                if node.name == 'SIN':
                     return Number(math.sin(arg.value))
-                elif node.func_name == 'COS':
+                elif node.name == 'COS':
                     return Number(math.cos(arg.value))
-                elif node.func_name == 'SQRT':
+                elif node.name == 'SQRT':
                     return Number(math.sqrt(arg.value))
                 
             return FunctionCall(node.name, arg)
